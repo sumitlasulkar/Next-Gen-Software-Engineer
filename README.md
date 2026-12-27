@@ -133,7 +133,7 @@ This repository is actively being developed. Topics and milestones will be updat
 **Sumit Lasulkar**
 
 - GitHub: https://github.com/sumitlasulkar
-- LinkedIn: https://www.linkedin.com/in/lasulkar-sumit-b78ba4409/
+- LinkedIn: https://www.linkedin.com/in/sumit-lasulkar-57931b308/
 - Youtube: https://www.youtube.com/@sumitlasulkar
 - Instagram: https://www.instagram.com/lasulkarsumit/
 
