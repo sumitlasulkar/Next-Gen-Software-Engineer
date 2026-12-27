@@ -113,7 +113,7 @@ The roadmap emphasizes engineering fundamentals, practical implementation, produ
 
 ## YouTube Playlist
 
-[Watch the Next-Gen Software Engineer Series]([YOUR_PLAYLIST_URL](https://www.youtube.com/playlist?list=PLNv2qxVOPuu8))
+[Watch the Next-Gen Software Engineer Series](https://www.youtube.com/playlist?list=PLNv2qxVOPuu8)
 
 ## Target Audience
 
